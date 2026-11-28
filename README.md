@@ -1,6 +1,6 @@
 ## Hey, I'm Ayaan Choudhury 👋
 
-Pre-Final undergrad at [IIT Jodhpur](https://iitj.ac.in/), studying Mechanical Engineering with a specialization in Robotics & Mobility Systems.
+Final-year undergrad at [IIT Jodhpur](https://iitj.ac.in/), studying Mechanical Engineering with a specialization in Robotics & Mobility Systems.
 
 I spend most of my time trying to get robots to understand the world, teaching them to *see* where they are, *feel* what they're touching, and *move* like they mean it. Somewhere at the intersection of perception, manipulation, and reinforcement learning is where I live.
 
